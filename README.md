@@ -1,14 +1,14 @@
-# Infrastructure Réseau Sécurisée (DHCP, DNS, SSH, SFTP)
+# 🔐 Infrastructure Réseau Sécurisée (DHCP, DNS, SSH, SFTP)
 
 ![Linux](https://img.shields.io/badge/Linux-Debian%2FUbuntu-blue)
 ![Domain](https://img.shields.io/badge/Domain-Network%20Security-red)
 ![Level](https://img.shields.io/badge/Level-Intermediate%2B-orange)
 
-Infrastructure Linux mono‑serveur reproduisant un socle réseau d’entreprise avec **déploiement, durcissement et validation** de services critiques.
+> Infrastructure Linux mono‑serveur reproduisant un socle réseau d’entreprise avec **déploiement, durcissement et validation** de services critiques.
 
 ---
 
-## Résumé exécutif
+## 📋 Présentation
 
 Conception et mise en œuvre d’une plateforme réseau intégrant **DHCP, DNS, SSH et SFTP**, avec contrôles de sécurité appliqués (hardening SSH, cloisonnement SFTP, réduction de surface d’attaque) et **tests de validation fonctionnelle**.
 
@@ -16,7 +16,7 @@ Objectif : démontrer des compétences opérationnelles en **administration syst
 
 ---
 
-## Périmètre technique
+## 🧩 Périmètre technique
 
 * OS : Debian / Ubuntu
 * DHCP : ISC DHCP Server
@@ -26,7 +26,7 @@ Objectif : démontrer des compétences opérationnelles en **administration syst
 
 ---
 
-## Réalisations clés
+## ✅ Réalisations clés
 
 * Déploiement d’un **serveur DHCP** avec plage d’adresses et options réseau (gateway, DNS)
 * Mise en place d’un **DNS local (Bind9)** avec zones et résolution interne
@@ -36,7 +36,7 @@ Objectif : démontrer des compétences opérationnelles en **administration syst
 
 ---
 
-## Contrôles de sécurité implémentés
+## 🔒 Contrôles de sécurité implémentés
 
 * Désactivation de `PermitRootLogin`
 * Désactivation de `PasswordAuthentication`
@@ -47,7 +47,7 @@ Objectif : démontrer des compétences opérationnelles en **administration syst
 
 ---
 
-## Architecture
+## 🏗️ Architecture
 
 ```mermaid
 graph TD
@@ -62,7 +62,7 @@ graph TD
 
 ---
 
-## Extraits de configuration
+## 🔧 Extraits de configuration
 
 ### DHCP
 
@@ -93,7 +93,7 @@ Match User sftpuser
 
 ---
 
-## Validation / Tests
+## 🧪 Validation / Tests
 
 * Attribution IP dynamique : `ip a`
 * Résolution DNS : `nslookup`, `dig`
@@ -102,7 +102,7 @@ Match User sftpuser
 
 ---
 
-## Limites
+## ⚠️ Limites
 
 * Architecture mono‑nœud (pas de redondance)
 * Absence de supervision (SIEM / IDS non intégrés)
@@ -110,7 +110,7 @@ Match User sftpuser
 
 ---
 
-## Compétences démontrées
+## 🧠 Compétences démontrées
 
 * Administration Linux (services, configuration système)
 * Réseaux (DHCP, DNS, routage basique)
@@ -120,7 +120,7 @@ Match User sftpuser
 
 ---
 
-## Valeur pour un contexte professionnel
+## 💼 Valeur pour un contexte professionnel
 
 Ce projet illustre la capacité à :
 
@@ -131,7 +131,7 @@ Ce projet illustre la capacité à :
 
 ---
 
-## Structure
+## 📁 Structure du dépôt
 
 ```
 .
@@ -141,7 +141,7 @@ Ce projet illustre la capacité à :
 
 ---
 
-## Documentation
+## 📖 Documentation
 
 Le PDF associé contient :
 
@@ -151,7 +151,9 @@ Le PDF associé contient :
 
 ---
 
-## Auteur
+## 👤 Auteur
 
-Alexis Noiret
-Étudiant en cybersécurité
+**Alexis Noiret** — Bachelor IT Cybersécurité, La Plateforme
+
+- Portfolio : [alexis-noiret.students-laplateforme.io](https://alexis-noiret.students-laplateforme.io)
+- GitHub : [github.com/alexis-noiret](https://github.com/alexis-noiret)
